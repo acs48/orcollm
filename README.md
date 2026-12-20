@@ -449,7 +449,7 @@ Only the `ui` subpackage touches [Fyne](https://fyne.io) — the core library,
 `rag`, `raghttp`, and `orpc` are plain Go with no UI dependency. The UI layer
 uses Fyne through its public API, and the example additionally builds on
 [wesktop](https://github.com/acs48/wesktop), the author's Fyne toolkit layer.
-Fyne belongs to its developers (MIT); this project is not affiliated with or
+Fyne belongs to its developers (BSD-3-Clause); this project is not affiliated with or
 endorsed by the Fyne project.
 
 ---
@@ -483,7 +483,7 @@ orcollm vendors no third-party source and derives no code from other
 projects; everything it uses lives in `go.mod` as separate, unmodified Go
 modules under their own licenses — no NOTICE file obligations are triggered:
 
-- [Fyne v2](https://fyne.io) — MIT (UI layer only; see
+- [Fyne v2](https://fyne.io) — BSD-3-Clause (UI layer only; see
   [Built on Fyne](#built-on-fyne))
 - `github.com/mattn/go-sqlite3` — MIT (embeds the public-domain SQLite engine)
 - `golang.org/x/net` — BSD-3-Clause (HTML parsing in `rag/extract`)
