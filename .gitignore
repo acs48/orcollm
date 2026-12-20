@@ -32,3 +32,51 @@ go.work.sum
 # Editor/IDE
 # .idea/
 # .vscode/
+
+# Local assistant notes (never publish)
+/AGENTS.md
+/agents.md
+/ISSUES.md
+/issues.md
+
+# WASM and application build output
+*.wasm
+*.apk
+*.ipa
+wasm/
+*.app/
+*.bundle/
+
+# Native and Go build intermediates
+*.a
+*.o
+*.obj
+*.lib
+*.pdb
+*.exp
+*.ilk
+*.idb
+__debug_bin*
+bin/
+build/
+dist/
+coverage/
+
+# Scratch and backup files
+*__
+*.bak
+*.tmp
+*.temp
+*~
+*.orig
+*.rej
+*.swp
+*.swo
+
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Kilo Code assistant harness
+.kilo/

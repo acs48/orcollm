@@ -1,0 +1,11 @@
+Website = "https://github.com/acs48/orcollm"
+
+[Details]
+Icon = "Icon.png"
+Name = "Orcollm Example"
+ID = "io.github.acs48.orcollm.example"
+Version = "0.0.1"
+Build = 4
+
+[Migrations]
+fyneDo = false

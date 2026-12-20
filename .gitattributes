@@ -1,0 +1,33 @@
+# Normalize line endings so the stored tree is LF everywhere and
+# contributors on Windows autocrlf produce the same diffs.
+* text=auto
+
+*.go text eol=lf
+*.md text eol=lf
+*.mod text eol=lf
+*.sum text eol=lf
+*.toml text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.js text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+
+# Binary assets
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.ttf binary
+*.otf binary
+*.wasm binary
+*.exe binary
+*.dll binary
+*.so binary
+*.dylib binary
+*.apk binary
+*.ipa binary
+*.db binary
+*.sqlite binary
+*.sqlite3 binary
